@@ -1,0 +1,15 @@
+D:\BRACE Task\DDD.Application\bin\Debug\net8.0\DDD.Application.deps.json
+D:\BRACE Task\DDD.Application\bin\Debug\net8.0\DDD.Application.dll
+D:\BRACE Task\DDD.Application\bin\Debug\net8.0\DDD.Application.pdb
+D:\BRACE Task\DDD.Application\bin\Debug\net8.0\DDD.Domain.dll
+D:\BRACE Task\DDD.Application\bin\Debug\net8.0\DDD.Domain.pdb
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.csproj.AssemblyReference.cache
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.AssemblyInfoInputs.cache
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.AssemblyInfo.cs
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.csproj.CoreCompileInputs.cache
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Appl.D68E3365.Up2Date
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.dll
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\refint\DDD.Application.dll
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\DDD.Application.pdb
+D:\BRACE Task\DDD.Application\obj\Debug\net8.0\ref\DDD.Application.dll

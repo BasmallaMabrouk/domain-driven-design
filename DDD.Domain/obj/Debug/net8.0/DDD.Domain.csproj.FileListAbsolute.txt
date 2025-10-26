@@ -1,0 +1,12 @@
+D:\BRACE Task\DDD.Domain\bin\Debug\net8.0\DDD.Domain.deps.json
+D:\BRACE Task\DDD.Domain\bin\Debug\net8.0\DDD.Domain.dll
+D:\BRACE Task\DDD.Domain\bin\Debug\net8.0\DDD.Domain.pdb
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.csproj.AssemblyReference.cache
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.AssemblyInfoInputs.cache
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.AssemblyInfo.cs
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.csproj.CoreCompileInputs.cache
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.dll
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\refint\DDD.Domain.dll
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\DDD.Domain.pdb
+D:\BRACE Task\DDD.Domain\obj\Debug\net8.0\ref\DDD.Domain.dll

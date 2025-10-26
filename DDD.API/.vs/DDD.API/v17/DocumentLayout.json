@@ -1,0 +1,793 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BRACE Task\\DDD.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\migrations\\20251025190543_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\common\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\ddd.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|d:\\brace task\\ddd.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|d:\\brace task\\ddd.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|d:\\brace task\\ddd.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\queries\\getproducts\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\queries\\getproducts\\getproductsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\queries\\getproducts\\getproductbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\queries\\getproducts\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\deleteproduct\\deleteproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\deleteproduct\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\updateproduct\\updateproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\updateproduct\\updateproductcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\updateproduct\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|d:\\brace task\\ddd.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C7DBEE4-7EBE-4861-A38D-69415A3F5847}|DDD.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\queries\\getcategorybyid\\getcategorybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\common\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\deletecategory\\deletecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\deletecategory\\deletecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\updatecategory\\updatecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\updatecategory\\updatecategorycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\updatecategory\\updatecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\queries\\getcategorybyid\\getcategorybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\queries\\getcategories\\getcategoriesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\queries\\getcategories\\getcategoriesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\createcategory\\createcategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\createproduct\\createproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\createproduct\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAF85E4-61D2-4BBC-BE71-5A9FD1F48D16}|..\\DDD.Infrastructure\\DDD.Infrastructure.csproj|d:\\brace task\\ddd.infrastructure\\ddd.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\events\\handlers\\categorycreatedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\categories\\commands\\createcategory\\createcategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\commands\\createproduct\\createproductcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\common\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\events\\categorycreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\features\\products\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A5D35-07CC-4B15-84C3-A46765AA2208}|..\\DDD.Application\\DDD.Application.csproj|d:\\brace task\\ddd.application\\common\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\events\\categorydeletedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\events\\categoryupdatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC8F102-3FBE-4829-89A6-7FFF7494BB99}|..\\DDD.Domain\\DDD.Domain.csproj|d:\\brace task\\ddd.domain\\ddd.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:34:18.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:21:46.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251025190543_InitialCreate.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\Migrations\\20251025190543_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\Migrations\\20251025190543_InitialCreate.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\Migrations\\20251025190543_InitialCreate.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\Migrations\\20251025190543_InitialCreate.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:05:43.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:20:28.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\BRACE Task\\DDD.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T14:50:18.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:22:38.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Common\\interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Common\\interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Common\\interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Common\\interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:09:59.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:17:05.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T15:09:26.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommandHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:24:16.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetProductByIdQuery.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQuery.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQuery.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:26:25.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DDD.Application.csproj",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\DDD.Application.csproj",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\DDD.Application.csproj",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\DDD.Application.csproj",
+              "RelativeToolTip": "..\\DDD.Application\\DDD.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T13:46:39.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:28:35.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetProductsQueryHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:48:42.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetProductsQuery.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:47:44.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetProductByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQueryHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQueryHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Queries\\GetProducts\\GetProductByIdQueryHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:27:01.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteProductCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:23:29.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA9wCYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:22:25.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateProductCommandValidator.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandValidator.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandValidator.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandValidator.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommandValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:21:48.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetCategoryByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQueryHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQueryHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQueryHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAApwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:05:14.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAxwCEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:30:23.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateProductCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:31:29.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Common\\Exceptions\\ValidationException.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Common\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:15:48.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:15:16.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DeleteCategoryCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommandHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAlwBoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:09:53.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteCategoryCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\DeleteCategory\\DeleteCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:12:00.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\DTOs\\CategoryDto.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:41:23.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateCategoryCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:08:42.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateCategoryCommandValidator.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandValidator.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandValidator.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandValidator.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommandValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:07:09.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GetCategoryByIdQuery.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQuery.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQuery.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQuery.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategoryById\\GetCategoryByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:04:32.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateCategoryCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\UpdateCategory\\UpdateCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:33:10.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetCategoriesQueryHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQueryHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQueryHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQueryHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:03:29.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetCategoriesQuery.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQuery.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQuery.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQuery.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Queries\\GetCategories\\GetCategoriesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:02:40.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:31:28.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:45:50.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreateCategoryCommand.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommand.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommand.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommand.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:32:55.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DDD.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Infrastructure\\DDD.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\DDD.Infrastructure\\DDD.Infrastructure.csproj",
+              "ToolTip": "D:\\BRACE Task\\DDD.Infrastructure\\DDD.Infrastructure.csproj",
+              "RelativeToolTip": "..\\DDD.Infrastructure\\DDD.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T14:22:27.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\DependencyInjection.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "..\\DDD.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:46:47.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CategoryCreatedEventHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Events\\Handlers\\CategoryCreatedEventHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Events\\Handlers\\CategoryCreatedEventHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Events\\Handlers\\CategoryCreatedEventHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Events\\Handlers\\CategoryCreatedEventHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:44:48.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateCategoryCommandHandler.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommandHandler.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommandHandler.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Categories\\Commands\\CreateCategory\\CreateCategoryCommandHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:43:47.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateProductCommandValidator.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBZwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:44:13.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Common\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Common\\Mapping\\MappingProfile.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Common\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Common\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:25:21.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Features\\Products\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Features\\Products\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Features\\Products\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:26:14.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CategoryCreatedEvent.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryCreatedEvent.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Events\\CategoryCreatedEvent.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryCreatedEvent.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Events\\CategoryCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T11:58:08.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "..\\DDD.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:12:06.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:07:29.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryDeletedEvent.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryDeletedEvent.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Events\\CategoryDeletedEvent.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryDeletedEvent.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Events\\CategoryDeletedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:06:39.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CategoryUpdatedEvent.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryUpdatedEvent.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Events\\CategoryUpdatedEvent.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Events\\CategoryUpdatedEvent.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Events\\CategoryUpdatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:05:05.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T11:53:48.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\Entities\\Category.cs",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "..\\DDD.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T11:43:47.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DDD.Domain.csproj",
+              "DocumentMoniker": "D:\\BRACE Task\\DDD.Domain\\DDD.Domain.csproj",
+              "RelativeDocumentMoniker": "..\\DDD.Domain\\DDD.Domain.csproj",
+              "ToolTip": "D:\\BRACE Task\\DDD.Domain\\DDD.Domain.csproj",
+              "RelativeToolTip": "..\\DDD.Domain\\DDD.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T23:37:14.705Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
